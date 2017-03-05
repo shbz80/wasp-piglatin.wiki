@@ -34,3 +34,29 @@ Reflections about the wasp-piglatin wiki!
 * **Shahbaz**
 
 * **Rui** The easiness of parallel development with different users.
+
+# Iteration 2 reflections
+
+**What went well?**
+
+* **Amir**
+
+* **Shahbaz**
+
+* **Rui** Besides providing a good organization, and a clear view of what need to be done, the Issue tracking system, also allows for a very simple and efficient parallel development by multiple user. The development of features in a Test-Driven environment allows for the developers to feel more confident about their development, and not afraid of breaking/ruining previously developed functionalities.
+
+**What would you like to improve or do differently?**
+
+* **Amir**
+
+* **Shahbaz**
+
+* **Rui** 
+
+**What surprised you?**
+
+* **Amir**
+
+* **Shahbaz**
+
+* **Rui** 
