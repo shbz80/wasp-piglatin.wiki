@@ -51,7 +51,7 @@ Reflections about the wasp-piglatin wiki!
 
 * **Shahbaz**
 
-* **Rui** 
+* **Rui** I would love that all of my teammates had the same indentation and naming style as I have. Not that mine is correct, just that I would like them to have it.
 
 **What surprised you?**
 
@@ -59,4 +59,4 @@ Reflections about the wasp-piglatin wiki!
 
 * **Shahbaz**
 
-* **Rui** 
+* **Rui** Test-driven development is surprisingly easy and brings an immediate feeling of accomplishment, when the code is finally passing all the tests.
