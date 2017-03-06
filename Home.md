@@ -6,7 +6,7 @@ Reflections about the wasp-piglatin wiki!
 
 * **Amir**
 
-* **Shahbaz**
+* **Shahbaz** I have used GitHub only for small projects.
 
 * **Rui** I have used GitHub before for team projects. However I have never made use of the issue tracking tool.
 
@@ -14,7 +14,7 @@ Reflections about the wasp-piglatin wiki!
 
 * **Amir**
 
-* **Shahbaz**
+* **Shahbaz** Git workflow was easy to understand. Setting up Ant build system for a project was more challenging.
 
 * **Rui** It is fairly easy to set up the automated compiling, cleaning and testing environment. And even easier to extend it to handle more advanced versions of the code.
 
@@ -23,7 +23,7 @@ Reflections about the wasp-piglatin wiki!
 
 * **Amir**
 
-* **Shahbaz**
+* **Shahbaz** It was hard to adapt an existing folder structure to an Eclipse project. So finally didn't use Eclipse.
 
 * **Rui** Some difficulties arise when team members have different preferred methods of development, specially, when it comes to IDEs. It is hard to have a common system, which all user with different IDEs (Eclipes, Netbeans or simple text editors) can build and compile.
 
