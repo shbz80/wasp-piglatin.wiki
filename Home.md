@@ -4,7 +4,7 @@ Reflections about the wasp-piglatin wiki!
 
 **What is the authors' background expertise on version control systems?**
 
-* **Amir**
+* **Amir** I have used Git before for team projects. 
 
 * **Shahbaz** I have used GitHub only for small projects.
 
@@ -12,7 +12,7 @@ Reflections about the wasp-piglatin wiki!
 
 **What tasks were easy?**
 
-* **Amir**
+* **Amir** Understanding the Git and version control was easy. The challenge would be configuring the project based on git and have all Junit and Java project in on editor eh., Eclipse.  
 
 * **Shahbaz** Git workflow was easy to understand. Setting up Ant build system for a project was more challenging.
 
@@ -21,7 +21,7 @@ Reflections about the wasp-piglatin wiki!
 
 **Were there problems that were difficult to sort out?**
 
-* **Amir**
+* **Amir** Configuring the Eclips was challenging. At this point I am not able to run the Junit tests on my utilizing my Eclipse editor. At this point The Junit is not integrated in my Eclipse and to run the test I am using command line. 
 
 * **Shahbaz** It was hard to adapt an existing folder structure to an Eclipse project. So finally didn't use Eclipse.
 
@@ -29,7 +29,7 @@ Reflections about the wasp-piglatin wiki!
 
 **What surprised you?**
 
-* **Amir**
+* **Amir** the Issue tracking system was very ice, kind of replacing the Scrum board that you can track all issue. I would like to see if some one is already working on issue to avoid possible conflict. 
 
 * **Shahbaz** What tools are available for test driven development.
 
@@ -39,15 +39,14 @@ Reflections about the wasp-piglatin wiki!
 
 **What went well?**
 
-* **Amir**
-
+* **Amir** I like the test driven development. 
 * **Shahbaz** The test driven development process went well. Basic git operations all worked fine without much confusion. All team member were able to contribute features without much conflict.
 
 * **Rui** Besides providing a good organization, and a clear view of what need to be done, the Issue tracking system, also allows for a very simple and efficient parallel development by multiple user. The development of features in a Test-Driven environment allows for the developers to feel more confident about their development, and not afraid of breaking/ruining previously developed functionalities.
 
 **What would you like to improve or do differently?**
 
-* **Amir**
+* **Amir** To make most of it I would say we should come with software design and the expected methods. based on that we could write a test and later implement the method to pass the test. 
 
 * **Shahbaz** Try adding new classes. This didn't work so far.
 
@@ -55,7 +54,7 @@ Reflections about the wasp-piglatin wiki!
 
 **What surprised you?**
 
-* **Amir**
+* **Amir** I really used to like Test-driven development. The art would be coming with simple and complete set of tests to ensure your software quality at the end. 
 
 * **Shahbaz** How useful git and TDD are!
 
