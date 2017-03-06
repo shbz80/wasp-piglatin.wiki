@@ -21,7 +21,7 @@ Reflections about the wasp-piglatin wiki!
 
 **Were there problems that were difficult to sort out?**
 
-* **Amir** Configuring the Eclips was challenging. At this point I am not able to run the Junit tests on my utilizing my Eclipse editor. At this point The Junit is not integrated in my Eclipse and to run the test I am using command line. 
+* **Amir** Configuring the Eclips was challenging. At this point I am not able to run the Junit tests on my utilizing my Eclipse editor. At this point The Junit is not integrated in my Eclipse and to run the test I am using command line. additionally, I would like to see if some one is already working on issue to avoid possible conflict. 
 
 * **Shahbaz** It was hard to adapt an existing folder structure to an Eclipse project. So finally didn't use Eclipse.
 
