@@ -29,7 +29,7 @@ Reflections about the wasp-piglatin wiki!
 
 **What surprised you?**
 
-* **Amir** the Issue tracking system was very ice, kind of replacing the Scrum board that you can track all issue. I would like to see if some one is already working on issue to avoid possible conflict. 
+* **Amir** the Issue tracking system was very nice, kind of replacing the Scrum board that you can track all issue. 
 
 * **Shahbaz** What tools are available for test driven development.
 
