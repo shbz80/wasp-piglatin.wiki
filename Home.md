@@ -62,17 +62,17 @@ Reflections about the wasp-piglatin wiki!
 
 # Iteration 3 reflections
 
-**What is the authors' background expertise on version control systems?**
-
 * **Amir**
+
 * **Shahbaz** 
+
 * **Rui** 
 
 **What tasks were easy?**
 
 * **Amir** 
 
-* **Shahbaz** 
+* **Shahbaz** Creating feature branches and issuing pull requests were extremely easy.
 
 * **Rui** 
 
@@ -81,14 +81,15 @@ Reflections about the wasp-piglatin wiki!
 
 * **Amir**  
 
-* **Shahbaz** 
+* **Shahbaz** Code refactoring is always a tricky business. Feature branches could become stale.
+
 * **Rui** 
 
 **What surprised you?**
 
 * **Amir** 
 
-* **Shahbaz** 
+* **Shahbaz** Code review and merging feature branches is more useful than expected. 
 
 * **Rui** 
 
@@ -97,10 +98,12 @@ Reflections about the wasp-piglatin wiki!
 **What went well?**
 
 * **Amir** 
-* **Shahbaz** 
+
+* **Shahbaz** Setting up Travis CI was extremely easy.
+
 * **Rui** 
 
-**What would you like to improve or do differently?**
+**Were there problems that were difficult to sort out?**
 
 * **Amir** 
 
@@ -112,6 +115,6 @@ Reflections about the wasp-piglatin wiki!
 
 * **Amir** 
 
-* **Shahbaz** 
+* **Shahbaz** Usefulness of continuous integration. 
 
 * **Rui** 
