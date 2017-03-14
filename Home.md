@@ -59,3 +59,59 @@ Reflections about the wasp-piglatin wiki!
 * **Shahbaz** How useful git and TDD are!
 
 * **Rui** Test-driven development is surprisingly easy and brings an immediate feeling of accomplishment, when the code is finally passing all the tests.
+
+# Iteration 3 reflections
+
+**What is the authors' background expertise on version control systems?**
+
+* **Amir**
+* **Shahbaz** 
+* **Rui** 
+
+**What tasks were easy?**
+
+* **Amir** 
+
+* **Shahbaz** 
+
+* **Rui** 
+
+
+**Were there problems that were difficult to sort out?**
+
+* **Amir**  
+
+* **Shahbaz** 
+* **Rui** 
+
+**What surprised you?**
+
+* **Amir** 
+
+* **Shahbaz** 
+
+* **Rui** 
+
+# Iteration 4 reflections
+
+**What went well?**
+
+* **Amir** 
+* **Shahbaz** 
+* **Rui** 
+
+**What would you like to improve or do differently?**
+
+* **Amir** 
+
+* **Shahbaz** 
+
+* **Rui** 
+
+**What surprised you?**
+
+* **Amir** 
+
+* **Shahbaz** 
+
+* **Rui** 
