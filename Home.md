@@ -95,7 +95,7 @@ Reflections about the wasp-piglatin wiki!
 
 * **Shahbaz** Setting up Travis CI was extremely easy.
 
-* **Rui** 
+* **Rui** Travis CI is really useful. It's extremely important to have an automated "referee" which lets us know if the developed code is runnable/working (passing the automated tests). This might complicate the life of the developer (when a commit is rejected, due to not passing Travis), but it definitely benefits the whole team, by assuring that published code is working/functional code.
 
 **Were there problems that were difficult to sort out?**
 
@@ -103,7 +103,7 @@ Reflections about the wasp-piglatin wiki!
 
 * **Shahbaz** 
 
-* **Rui** 
+* **Rui** Not really.
 
 **What surprised you?**
 
@@ -111,4 +111,11 @@ Reflections about the wasp-piglatin wiki!
 
 * **Shahbaz** Usefulness of continuous integration. 
 
-* **Rui** 
+* **Rui** The easiness of contributing to other projects by the means of a Pull Request.
+
+
+# General Assignment Discussion
+
+This assignment was very well structured, and it taught a lot of Toolchain basic functionalities. The usefulness of such functionalities is very evident once one goes over this assignment. Unfortunately we did not do most of the optional tasks.
+Indeed a great assignment, which will certainly be very beneficial in our future software projects.
+
