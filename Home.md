@@ -62,19 +62,13 @@ Reflections about the wasp-piglatin wiki!
 
 # Iteration 3 reflections
 
-* **Amir**
-
-* **Shahbaz** 
-
-* **Rui** 
-
 **What tasks were easy?**
 
 * **Amir** 
 
 * **Shahbaz** Creating feature branches and issuing pull requests were extremely easy.
 
-* **Rui** 
+* **Rui** Development on a branch really simplifies the team work, since it separates the branch developers from parallel development of other features, however... (continues in "Were there problems that were difficult to sort out")
 
 
 **Were there problems that were difficult to sort out?**
@@ -83,7 +77,7 @@ Reflections about the wasp-piglatin wiki!
 
 * **Shahbaz** Code refactoring is always a tricky business. Feature branches could become stale.
 
-* **Rui** 
+* **Rui** Branching back from a development branch into the master branch can present some troubles, especially if the work developed in parallel is happening in sections of code which heavily interact. I do not doubt the benefit of the usage of branches, however I think they are far more suitable for bigger teams and bigger features than ours (3 member team working on very similar features)
 
 **What surprised you?**
 
@@ -91,7 +85,7 @@ Reflections about the wasp-piglatin wiki!
 
 * **Shahbaz** Code review and merging feature branches is more useful than expected. 
 
-* **Rui** 
+* **Rui** Nothing really, however I wish we have had the time to try the Code Coverage and Cyclomatic Complexity analysis of the code.
 
 # Iteration 4 reflections
 
