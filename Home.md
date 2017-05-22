@@ -64,7 +64,8 @@ Reflections about the wasp-piglatin wiki!
 
 **What tasks were easy?**
 
-* **Amir** 
+* **Amir** branching and do independent development with issuing the pull requests was straight forward and very useful.
+
 
 * **Shahbaz** Creating feature branches and issuing pull requests were extremely easy.
 
@@ -73,7 +74,7 @@ Reflections about the wasp-piglatin wiki!
 
 **Were there problems that were difficult to sort out?**
 
-* **Amir**  
+* **Amir** you should always be ready when you are merging your development branch with master Branch (conflict specifically for parallel development). 
 
 * **Shahbaz** Code refactoring is always a tricky business. Feature branches could become stale.
 
@@ -81,7 +82,7 @@ Reflections about the wasp-piglatin wiki!
 
 **What surprised you?**
 
-* **Amir** 
+* **Amir** The code should be well design that each developer can work independently on part of the code else this way of working arise lots of conflict. 
 
 * **Shahbaz** Code review and merging feature branches is more useful than expected. 
 
