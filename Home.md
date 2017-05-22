@@ -91,7 +91,7 @@ Reflections about the wasp-piglatin wiki!
 
 **What went well?**
 
-* **Amir** 
+* **Amir** configuring the CI was straight forward. It was easy to adapt the way of working to have CI in mind. 
 
 * **Shahbaz** Setting up Travis CI was extremely easy.
 
@@ -99,7 +99,7 @@ Reflections about the wasp-piglatin wiki!
 
 **Were there problems that were difficult to sort out?**
 
-* **Amir** 
+* **Amir** The only problem was the CI was not platform agnostic. I saw that some tests was running in my platform but not in remote repository. 
 
 * **Shahbaz** 
 
@@ -107,7 +107,7 @@ Reflections about the wasp-piglatin wiki!
 
 **What surprised you?**
 
-* **Amir** 
+* **Amir** How CI can ease of your development as you can see all possible problem at early stage. The team can take advantage of CI by assuring high quality code where all test can be checked automatically.
 
 * **Shahbaz** Usefulness of continuous integration. 
 
